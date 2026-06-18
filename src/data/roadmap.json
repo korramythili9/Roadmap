@@ -1,0 +1,1142 @@
+{
+  "metadata": {
+    "title": "Placement Preparation - Coding Skills Roadmap",
+    "target_audience": "4th Year Engineering Student",
+    "duration": "12-16 weeks",
+    "total_problems": "150+"
+  },
+  "BasicLevel": {
+    "description": "Foundation Building - Master fundamentals and basic problem solving",
+    "weeks": "1-4",
+    "total_problems": "45",
+    "topic": [
+      {
+        "name": "Arrays & Lists",
+        "problem": [
+          {
+            "id": "B1",
+            "title": "Find Maximum Element",
+            "difficulty": "Basic",
+            "description": "Given an array, find and return the maximum element",
+            "concepts": "Array traversal, comparison",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B2",
+            "title": "Find Minimum Element",
+            "difficulty": "Basic",
+            "description": "Given an array, find and return the minimum element",
+            "concepts": "Array traversal, comparison",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B3",
+            "title": "Array Sum",
+            "difficulty": "Basic",
+            "description": "Calculate the sum of all elements in an array",
+            "concepts": "Array traversal, accumulation",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B4",
+            "title": "Array Average",
+            "difficulty": "Basic",
+            "description": "Find the average of all elements in an array",
+            "concepts": "Array traversal, division",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B5",
+            "title": "Linear Search",
+            "difficulty": "Basic",
+            "description": "Search for an element in an unsorted array",
+            "concepts": "Linear search, array traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B6",
+            "title": "Binary Search",
+            "difficulty": "Basic",
+            "description": "Search for an element in a sorted array using binary search",
+            "concepts": "Binary search, divide and conquer",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B7",
+            "title": "Count Occurrences",
+            "difficulty": "Basic",
+            "description": "Count how many times an element appears in an array",
+            "concepts": "Array traversal, counting",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B8",
+            "title": "Reverse an Array",
+            "difficulty": "Basic",
+            "description": "Reverse the elements of an array in-place",
+            "concepts": "Two pointers, array manipulation",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B9",
+            "title": "Array Rotation",
+            "difficulty": "Basic",
+            "description": "Rotate array elements by k positions",
+            "concepts": "Array manipulation, rotation techniques",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B10",
+            "title": "Second Largest Element",
+            "difficulty": "Basic",
+            "description": "Find the second largest element in an array",
+            "concepts": "Array traversal, comparison",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Strings",
+        "problem": [
+          {
+            "id": "B11",
+            "title": "String Length (without using built-in)",
+            "difficulty": "Basic",
+            "description": "Calculate the length of a string manually",
+            "concepts": "String iteration",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B12",
+            "title": "Reverse a String",
+            "difficulty": "Basic",
+            "description": "Reverse a string and return it",
+            "concepts": "String manipulation, two pointers",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "B13",
+            "title": "Check Palindrome",
+            "difficulty": "Basic",
+            "description": "Check if a string is a palindrome",
+            "concepts": "String comparison, two pointers",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B14",
+            "title": "Count Vowels",
+            "difficulty": "Basic",
+            "description": "Count the number of vowels in a string",
+            "concepts": "String traversal, counting",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B15",
+            "title": "Count Consonants",
+            "difficulty": "Basic",
+            "description": "Count the number of consonants in a string",
+            "concepts": "String traversal, counting",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B16",
+            "title": "String Comparison",
+            "difficulty": "Basic",
+            "description": "Compare two strings without using built-in comparison",
+            "concepts": "String traversal, character comparison",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B17",
+            "title": "Find Character Frequency",
+            "difficulty": "Basic",
+            "description": "Find frequency of each character in a string",
+            "concepts": "Hash map, string traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(k)"
+          },
+          {
+            "id": "B18",
+            "title": "Remove Spaces",
+            "difficulty": "Basic",
+            "description": "Remove all spaces from a string",
+            "concepts": "String manipulation, filtering",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "B19",
+            "title": "Check Anagram",
+            "difficulty": "Basic",
+            "description": "Check if two strings are anagrams",
+            "concepts": "Hash map, string comparison",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(k)"
+          },
+          {
+            "id": "B20",
+            "title": "Find First Non-Repeating Character",
+            "difficulty": "Basic",
+            "description": "Find the first character that appears only once",
+            "concepts": "Hash map, string traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(k)"
+          }
+        ]
+      },
+      {
+        "name": "Basic Math & Numbers",
+        "problem": [
+          {
+            "id": "B21",
+            "title": "Check Prime Number",
+            "difficulty": "Basic",
+            "description": "Determine if a number is prime",
+            "concepts": "Number theory, iteration",
+            "time_complexity": "O(√n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B22",
+            "title": "Factorial",
+            "difficulty": "Basic",
+            "description": "Calculate factorial of a number",
+            "concepts": "Recursion or iteration",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B23",
+            "title": "Fibonacci Series",
+            "difficulty": "Basic",
+            "description": "Generate Fibonacci series up to n terms",
+            "concepts": "Iteration, sequence generation",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "B24",
+            "title": "GCD (Greatest Common Divisor)",
+            "difficulty": "Basic",
+            "description": "Find GCD of two numbers using Euclidean algorithm",
+            "concepts": "Number theory, algorithm",
+            "time_complexity": "O(log(min(a,b)))",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B25",
+            "title": "LCM (Least Common Multiple)",
+            "difficulty": "Basic",
+            "description": "Find LCM of two numbers",
+            "concepts": "Number theory, GCD",
+            "time_complexity": "O(log(min(a,b)))",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B26",
+            "title": "Reverse a Number",
+            "difficulty": "Basic",
+            "description": "Reverse the digits of a number",
+            "concepts": "Number manipulation, modulo",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B27",
+            "title": "Check Armstrong Number",
+            "difficulty": "Basic",
+            "description": "Check if a number is Armstrong number",
+            "concepts": "Number theory, power function",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B28",
+            "title": "Sum of Digits",
+            "difficulty": "Basic",
+            "description": "Find the sum of digits of a number",
+            "concepts": "Number manipulation, iteration",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B29",
+            "title": "Power Function",
+            "difficulty": "Basic",
+            "description": "Calculate x^n without using built-in power function",
+            "concepts": "Iteration or recursion",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B30",
+            "title": "Check Perfect Square",
+            "difficulty": "Basic",
+            "description": "Check if a number is a perfect square",
+            "concepts": "Square root, number theory",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Sorting & Searching",
+        "problem": [
+          {
+            "id": "B31",
+            "title": "Bubble Sort",
+            "difficulty": "Basic",
+            "description": "Implement bubble sort algorithm",
+            "concepts": "Sorting, comparison",
+            "time_complexity": "O(n²)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B32",
+            "title": "Selection Sort",
+            "difficulty": "Basic",
+            "description": "Implement selection sort algorithm",
+            "concepts": "Sorting, selection",
+            "time_complexity": "O(n²)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B33",
+            "title": "Insertion Sort",
+            "difficulty": "Basic",
+            "description": "Implement insertion sort algorithm",
+            "concepts": "Sorting, insertion",
+            "time_complexity": "O(n²)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B34",
+            "title": "Merge Sort",
+            "difficulty": "Basic",
+            "description": "Implement merge sort algorithm",
+            "concepts": "Sorting, divide and conquer",
+            "time_complexity": "O(n log n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "B35",
+            "title": "Quick Sort",
+            "difficulty": "Basic",
+            "description": "Implement quick sort algorithm",
+            "concepts": "Sorting, partitioning",
+            "time_complexity": "O(n log n)",
+            "space_complexity": "O(log n)"
+          },
+          {
+            "id": "B36",
+            "title": "Missing Number in Array",
+            "difficulty": "Basic",
+            "description": "Find the missing number in array of 1 to n",
+            "concepts": "Array, math formula",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B37",
+            "title": "Duplicate Element",
+            "difficulty": "Basic",
+            "description": "Find duplicate element in array of 1 to n",
+            "concepts": "Array, XOR or hash set",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B38",
+            "title": "Move Zeros to End",
+            "difficulty": "Basic",
+            "description": "Move all zeros to the end while maintaining order",
+            "concepts": "Two pointers, array manipulation",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B39",
+            "title": "First Repeating Element",
+            "difficulty": "Basic",
+            "description": "Find the first element that repeats",
+            "concepts": "Hash set, array traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "B40",
+            "title": "Pairs with Given Sum",
+            "difficulty": "Basic",
+            "description": "Find all pairs in array that sum to a given value",
+            "concepts": "Hash set, two pointers",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          }
+        ]
+      },
+      {
+        "name": "Control Flow & Patterns",
+        "problem": [
+          {
+            "id": "B41",
+            "title": "Number Pattern 1",
+            "difficulty": "Basic",
+            "description": "Print triangle pattern with numbers",
+            "concepts": "Nested loops, patterns",
+            "time_complexity": "O(n²)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B42",
+            "title": "Star Pattern",
+            "difficulty": "Basic",
+            "description": "Print various star patterns",
+            "concepts": "Nested loops, string manipulation",
+            "time_complexity": "O(n²)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B43",
+            "title": "Odd or Even",
+            "difficulty": "Basic",
+            "description": "Check if a number is odd or even",
+            "concepts": "Modulo operator, conditions",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B44",
+            "title": "Leap Year",
+            "difficulty": "Basic",
+            "description": "Check if a year is a leap year",
+            "concepts": "Conditional logic",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "B45",
+            "title": "Simple Interest",
+            "difficulty": "Basic",
+            "description": "Calculate simple interest",
+            "concepts": "Mathematical formulas",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      }
+    ],
+    "learning_resources": {
+      "resource": [
+        "Master array operations and indexing",
+        "Understand Big O notation thoroughly",
+        "Practice two-pointer technique extensively",
+        "Learn all basic sorting algorithms",
+        "Get comfortable with hash maps and sets"
+      ]
+    }
+  },
+  "MediumLevel": {
+    "description": "Building Confidence - Data structures and intermediate algorithms",
+    "weeks": "5-8",
+    "total_problems": "35",
+    "prerequisite": "Complete all basic level problems",
+    "topic": [
+      {
+        "name": "Two Pointers & Sliding Window",
+        "problem": [
+          {
+            "id": "M1",
+            "title": "Two Sum (Sorted Array)",
+            "difficulty": "Medium",
+            "description": "Find two elements that sum to target in sorted array",
+            "concepts": "Two pointers, hash map",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M2",
+            "title": "Container with Most Water",
+            "difficulty": "Medium",
+            "description": "Find two lines that form container with max area",
+            "concepts": "Two pointers, greedy",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M3",
+            "title": "Longest Substring Without Repeating Characters",
+            "difficulty": "Medium",
+            "description": "Find longest substring with all unique characters",
+            "concepts": "Sliding window, hash map",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(k)"
+          },
+          {
+            "id": "M4",
+            "title": "Minimum Window Substring",
+            "difficulty": "Medium",
+            "description": "Find minimum window substring containing all characters",
+            "concepts": "Sliding window, hash map",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(k)"
+          },
+          {
+            "id": "M5",
+            "title": "Max Consecutive Ones",
+            "difficulty": "Medium",
+            "description": "Find maximum consecutive ones in array",
+            "concepts": "Sliding window, counting",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Linked Lists",
+        "problem": [
+          {
+            "id": "M6",
+            "title": "Reverse Linked List",
+            "difficulty": "Medium",
+            "description": "Reverse a linked list iteratively or recursively",
+            "concepts": "Linked list manipulation, pointers",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M7",
+            "title": "Merge Two Sorted Linked Lists",
+            "difficulty": "Medium",
+            "description": "Merge two sorted linked lists into one",
+            "concepts": "Linked list, merging",
+            "time_complexity": "O(n+m)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M8",
+            "title": "Middle of Linked List",
+            "difficulty": "Medium",
+            "description": "Find the middle node of a linked list",
+            "concepts": "Linked list, fast and slow pointers",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M9",
+            "title": "Detect Cycle in Linked List",
+            "difficulty": "Medium",
+            "description": "Detect if linked list contains a cycle",
+            "concepts": "Linked list, Floyd's algorithm",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M10",
+            "title": "Remove Duplicates from Sorted List",
+            "difficulty": "Medium",
+            "description": "Remove duplicate nodes from sorted linked list",
+            "concepts": "Linked list traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Stack & Queue",
+        "problem": [
+          {
+            "id": "M11",
+            "title": "Valid Parentheses",
+            "difficulty": "Medium",
+            "description": "Check if parentheses are balanced using stack",
+            "concepts": "Stack, string matching",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M12",
+            "title": "Next Greater Element",
+            "difficulty": "Medium",
+            "description": "Find next greater element for each element using stack",
+            "concepts": "Stack, monotonic stack",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M13",
+            "title": "Implement Queue using Stacks",
+            "difficulty": "Medium",
+            "description": "Implement queue data structure using two stacks",
+            "concepts": "Stack, queue",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M14",
+            "title": "LRU Cache",
+            "difficulty": "Medium",
+            "description": "Implement LRU Cache",
+            "concepts": "Hash map, doubly linked list",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M15",
+            "title": "Binary Tree Level Order Traversal",
+            "difficulty": "Medium",
+            "description": "Traverse binary tree level by level using queue",
+            "concepts": "Queue, BFS",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          }
+        ]
+      },
+      {
+        "name": "Binary Search",
+        "problem": [
+          {
+            "id": "M16",
+            "title": "Search in Rotated Sorted Array",
+            "difficulty": "Medium",
+            "description": "Search for element in rotated sorted array",
+            "concepts": "Binary search",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M17",
+            "title": "Find Peak Element",
+            "difficulty": "Medium",
+            "description": "Find a peak element",
+            "concepts": "Binary search",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M18",
+            "title": "First and Last Position",
+            "difficulty": "Medium",
+            "description": "Find first and last position of target in sorted array",
+            "concepts": "Binary search",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Dynamic Programming Basics",
+        "problem": [
+          {
+            "id": "M19",
+            "title": "Climbing Stairs",
+            "difficulty": "Medium",
+            "description": "Count ways to climb stairs",
+            "concepts": "DP, recursion",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M20",
+            "title": "House Robber",
+            "difficulty": "Medium",
+            "description": "Maximize robbery without adjacent houses",
+            "concepts": "DP",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "M21",
+            "title": "Coin Change",
+            "difficulty": "Medium",
+            "description": "Find minimum coins needed for target sum",
+            "concepts": "DP",
+            "time_complexity": "O(n*m)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M22",
+            "title": "Longest Increasing Subsequence",
+            "difficulty": "Medium",
+            "description": "Find length of longest increasing subsequence",
+            "concepts": "DP",
+            "time_complexity": "O(n log n)",
+            "space_complexity": "O(n)"
+          }
+        ]
+      },
+      {
+        "name": "Hash Map & Set",
+        "problem": [
+          {
+            "id": "M23",
+            "title": "Two Sum (Unsorted)",
+            "difficulty": "Medium",
+            "description": "Find two elements that sum to target",
+            "concepts": "Hash map",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "M24",
+            "title": "Group Anagrams",
+            "difficulty": "Medium",
+            "description": "Group anagrams together from list of words",
+            "concepts": "Hash map, sorting",
+            "time_complexity": "O(n*k log k)",
+            "space_complexity": "O(n*k)"
+          },
+          {
+            "id": "M25",
+            "title": "Longest Consecutive Sequence",
+            "difficulty": "Medium",
+            "description": "Find longest consecutive numbers sequence",
+            "concepts": "Hash set",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          }
+        ]
+      },
+      {
+        "name": "Trees",
+        "problem": [
+          {
+            "id": "M26",
+            "title": "Inorder Traversal",
+            "difficulty": "Medium",
+            "description": "Inorder traversal of binary tree",
+            "concepts": "Tree traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          },
+          {
+            "id": "M27",
+            "title": "Preorder Traversal",
+            "difficulty": "Medium",
+            "description": "Preorder traversal of binary tree",
+            "concepts": "Tree traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          },
+          {
+            "id": "M28",
+            "title": "Postorder Traversal",
+            "difficulty": "Medium",
+            "description": "Postorder traversal of binary tree",
+            "concepts": "Tree traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          },
+          {
+            "id": "M29",
+            "title": "Maximum Path Sum",
+            "difficulty": "Medium",
+            "description": "Find maximum path sum in binary tree",
+            "concepts": "DFS, recursion",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          },
+          {
+            "id": "M30",
+            "title": "Lowest Common Ancestor",
+            "difficulty": "Medium",
+            "description": "Find LCA of two nodes in binary tree",
+            "concepts": "DFS",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          }
+        ]
+      },
+      {
+        "name": "Graphs",
+        "problem": [
+          {
+            "id": "M31",
+            "title": "DFS Traversal",
+            "difficulty": "Medium",
+            "description": "Depth First Search traversal of graph",
+            "concepts": "DFS",
+            "time_complexity": "O(V+E)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "M32",
+            "title": "BFS Traversal",
+            "difficulty": "Medium",
+            "description": "Breadth First Search traversal of graph",
+            "concepts": "BFS",
+            "time_complexity": "O(V+E)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "M33",
+            "title": "Number of Islands",
+            "difficulty": "Medium",
+            "description": "Count number of islands in grid",
+            "concepts": "BFS/DFS",
+            "time_complexity": "O(m*n)",
+            "space_complexity": "O(m*n)"
+          },
+          {
+            "id": "M34",
+            "title": "Topological Sort",
+            "difficulty": "Medium",
+            "description": "Find topological ordering of directed acyclic graph",
+            "concepts": "Kahn's algorithm",
+            "time_complexity": "O(V+E)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "M35",
+            "title": "Shortest Path (BFS)",
+            "difficulty": "Medium",
+            "description": "Find shortest path in unweighted graph",
+            "concepts": "BFS",
+            "time_complexity": "O(V+E)",
+            "space_complexity": "O(V)"
+          }
+        ]
+      }
+    ]
+  },
+  "HardLevel": {
+    "description": "Advanced Problem Solving - Complex algorithms and optimization",
+    "weeks": "9-12",
+    "total_problems": "20",
+    "topic": [
+      {
+        "name": "Advanced DP",
+        "problem": [
+          {
+            "id": "H1",
+            "title": "Edit Distance (Levenshtein)",
+            "difficulty": "Hard",
+            "description": "Minimum edits to transform one string to another",
+            "concepts": "2D DP",
+            "time_complexity": "O(m*n)",
+            "space_complexity": "O(m*n)"
+          },
+          {
+            "id": "H2",
+            "title": "Word Break II",
+            "difficulty": "Hard",
+            "description": "Find all possible ways to break string",
+            "concepts": "DP, backtracking",
+            "time_complexity": "O(n*2^n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "H3",
+            "title": "Maximum Rectangle",
+            "difficulty": "Hard",
+            "description": "Find maximum rectangle of 1s",
+            "concepts": "2D DP",
+            "time_complexity": "O(m*n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "H4",
+            "title": "Burst Balloons",
+            "difficulty": "Hard",
+            "description": "Maximum coins by bursting balloons",
+            "concepts": "DP",
+            "time_complexity": "O(n³)",
+            "space_complexity": "O(n²)"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Graphs",
+        "problem": [
+          {
+            "id": "H5",
+            "title": "Dijkstra's Algorithm",
+            "difficulty": "Hard",
+            "description": "Find shortest path in weighted graph",
+            "concepts": "Shortest path",
+            "time_complexity": "O((V+E)log V)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "H6",
+            "title": "Bellman-Ford Algorithm",
+            "difficulty": "Hard",
+            "description": "Shortest path with negative edges",
+            "concepts": "Shortest path",
+            "time_complexity": "O(V*E)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "H7",
+            "title": "Strongly Connected Components",
+            "difficulty": "Hard",
+            "description": "Find SCCs",
+            "concepts": "Graph theory",
+            "time_complexity": "O(V+E)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "H8",
+            "title": "MST (Kruskal)",
+            "difficulty": "Hard",
+            "description": "Find MST",
+            "concepts": "MST, Union-Find",
+            "time_complexity": "O(E log V)",
+            "space_complexity": "O(V)"
+          },
+          {
+            "id": "H9",
+            "title": "MST (Prim)",
+            "difficulty": "Hard",
+            "description": "Find MST",
+            "concepts": "MST",
+            "time_complexity": "O(E log V)",
+            "space_complexity": "O(V)"
+          }
+        ]
+      },
+      {
+        "name": "Advanced String & Array",
+        "problem": [
+          {
+            "id": "H10",
+            "title": "Regular Expression Matching",
+            "difficulty": "Hard",
+            "description": "Regex matching",
+            "concepts": "2D DP",
+            "time_complexity": "O(m*n)",
+            "space_complexity": "O(m*n)"
+          },
+          {
+            "id": "H11",
+            "title": "Wildcard Matching",
+            "difficulty": "Hard",
+            "description": "Pattern matching",
+            "concepts": "2D DP",
+            "time_complexity": "O(m*n)",
+            "space_complexity": "O(m*n)"
+          },
+          {
+            "id": "H12",
+            "title": "Median of Two Sorted Arrays",
+            "difficulty": "Hard",
+            "description": "Find median of two sorted arrays",
+            "concepts": "Binary search",
+            "time_complexity": "O(log(min(m,n)))",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Trees",
+        "problem": [
+          {
+            "id": "H13",
+            "title": "Serialize and Deserialize Tree",
+            "difficulty": "Hard",
+            "description": "Convert tree to string and back",
+            "concepts": "Tree traversal",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "H14",
+            "title": "Binary Tree Max Path Sum (Variant)",
+            "difficulty": "Hard",
+            "description": "Path sum calculation",
+            "concepts": "DFS",
+            "time_complexity": "O(n)",
+            "space_complexity": "O(h)"
+          },
+          {
+            "id": "H15",
+            "title": "AVL Tree Insertion",
+            "difficulty": "Hard",
+            "description": "Balance AVL tree",
+            "concepts": "Balanced BST",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(1)"
+          }
+        ]
+      },
+      {
+        "name": "Backtracking & NP Problems",
+        "problem": [
+          {
+            "id": "H16",
+            "title": "N-Queens Problem",
+            "difficulty": "Hard",
+            "description": "Place N queens",
+            "concepts": "Backtracking",
+            "time_complexity": "O(N!)",
+            "space_complexity": "O(N)"
+          },
+          {
+            "id": "H17",
+            "title": "Sudoku Solver",
+            "difficulty": "Hard",
+            "description": "Solve Sudoku",
+            "concepts": "Backtracking",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(1)"
+          },
+          {
+            "id": "H18",
+            "title": "Hamiltonian Cycle",
+            "difficulty": "Hard",
+            "description": "Find Hamiltonian cycle",
+            "concepts": "Backtracking",
+            "time_complexity": "O(N!)",
+            "space_complexity": "O(N)"
+          }
+        ]
+      },
+      {
+        "name": "Advanced Design & Optimization",
+        "problem": [
+          {
+            "id": "H19",
+            "title": "Segment Tree",
+            "difficulty": "Hard",
+            "description": "Implement segment tree",
+            "concepts": "Segment tree",
+            "time_complexity": "O(log n)",
+            "space_complexity": "O(n)"
+          },
+          {
+            "id": "H20",
+            "title": "Union-Find with Path Compression",
+            "difficulty": "Hard",
+            "description": "Implement Union-Find",
+            "concepts": "Union-Find",
+            "time_complexity": "O(1)",
+            "space_complexity": "O(n)"
+          }
+        ]
+      }
+    ]
+  },
+  "StudyPlan": {
+    "week": [
+      {
+        "number": "1-2",
+        "focus": "Arrays, basic math, and linear search",
+        "problems_to_solve": "10-12",
+        "key_topics": "Array operations, loop structures, complexity analysis"
+      },
+      {
+        "number": "3-4",
+        "focus": "Strings, sorting algorithms, and searching",
+        "problems_to_solve": "10-12",
+        "key_topics": "String manipulation, comparison sorts, binary search"
+      },
+      {
+        "number": "5",
+        "focus": "Two pointers, sliding window, and linked lists",
+        "problems_to_solve": "8-10",
+        "key_topics": "Pointer manipulation, window optimization, linked list operations"
+      },
+      {
+        "number": "6",
+        "focus": "Stack, queue, and hash maps",
+        "problems_to_solve": "8-10",
+        "key_topics": "LIFO/FIFO, hash operations, data structure design"
+      },
+      {
+        "number": "7",
+        "focus": "Trees and tree traversals",
+        "problems_to_solve": "8-10",
+        "key_topics": "Tree structures, DFS, recursion patterns"
+      },
+      {
+        "number": "8",
+        "focus": "Graphs and BFS/DFS",
+        "problems_to_solve": "8-10",
+        "key_topics": "Graph representation, traversal, connectivity"
+      },
+      {
+        "number": "9",
+        "focus": "Dynamic Programming basics",
+        "problems_to_solve": "8-10",
+        "key_topics": "Recursion, memoization, optimal substructure"
+      },
+      {
+        "number": "10",
+        "focus": "Advanced DP and backtracking",
+        "problems_to_solve": "8-10",
+        "key_topics": "Interval DP, state compression, constraint satisfaction"
+      },
+      {
+        "number": "11",
+        "focus": "Advanced graph algorithms",
+        "problems_to_solve": "8-10",
+        "key_topics": "Shortest paths, MST, graph theory"
+      },
+      {
+        "number": "12",
+        "focus": "Complex problems and optimization",
+        "problems_to_solve": "8-10",
+        "key_topics": "Problem decomposition, optimization techniques"
+      }
+    ]
+  },
+  "Tips": {
+    "tip": [
+      {
+        "priority": "1",
+        "text": "Solve problems daily - consistency is key to improvement"
+      },
+      {
+        "priority": "2",
+        "text": "Don't just code - analyze time and space complexity for each solution"
+      },
+      {
+        "priority": "3",
+        "text": "Understand the \"why\" behind algorithms, not just memorize code"
+      },
+      {
+        "priority": "4",
+        "text": "Start with brute force, then optimize - understand the improvement path"
+      },
+      {
+        "priority": "5",
+        "text": "Practice on multiple coding platforms: LeetCode, HackerRank, GeeksforGeeks"
+      },
+      {
+        "priority": "6",
+        "text": "Review solutions from others after solving yourself"
+      },
+      {
+        "priority": "7",
+        "text": "Focus on patterns - many problems are variations of common patterns"
+      },
+      {
+        "priority": "8",
+        "text": "Build strong fundamentals before moving to advanced topics"
+      },
+      {
+        "priority": "9",
+        "text": "Mock interviews are essential - practice speaking out loud while coding"
+      },
+      {
+        "priority": "10",
+        "text": "Stay positive and don't give up - some problems take time to click"
+      }
+    ]
+  }
+}
